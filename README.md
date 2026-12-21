@@ -55,6 +55,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/KISHAN1506/DSA_leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KISHAN1506/DSA_leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/KISHAN1506/DSA_leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/KISHAN1506/DSA_leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/KISHAN1506/DSA_leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/KISHAN1506/DSA_leetcode/tree/master/2409-count-days-spent-together) |
 | [2947-count-beautiful-substrings-i](https://github.com/KISHAN1506/DSA_leetcode/tree/master/2947-count-beautiful-substrings-i) |
@@ -211,6 +212,7 @@
 | [1048-longest-string-chain](https://github.com/KISHAN1506/DSA_leetcode/tree/master/1048-longest-string-chain) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/KISHAN1506/DSA_leetcode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1406-stone-game-iii](https://github.com/KISHAN1506/DSA_leetcode/tree/master/1406-stone-game-iii) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/KISHAN1506/DSA_leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3693-climbing-stairs-ii](https://github.com/KISHAN1506/DSA_leetcode/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/KISHAN1506/DSA_leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Breadth-First Search
