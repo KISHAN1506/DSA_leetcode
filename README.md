@@ -204,6 +204,7 @@
 | [0022-generate-parentheses](https://github.com/KISHAN1506/DSA_leetcode/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/KISHAN1506/DSA_leetcode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/KISHAN1506/DSA_leetcode/tree/master/0045-jump-game-ii) |
+| [0062-unique-paths](https://github.com/KISHAN1506/DSA_leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/KISHAN1506/DSA_leetcode/tree/master/0070-climbing-stairs) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/KISHAN1506/DSA_leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/KISHAN1506/DSA_leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -343,6 +344,7 @@
 | ------- |
 | [0012-integer-to-roman](https://github.com/KISHAN1506/DSA_leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/KISHAN1506/DSA_leetcode/tree/master/0013-roman-to-integer) |
+| [0062-unique-paths](https://github.com/KISHAN1506/DSA_leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/KISHAN1506/DSA_leetcode/tree/master/0070-climbing-stairs) |
 | [0166-fraction-to-recurring-decimal](https://github.com/KISHAN1506/DSA_leetcode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0368-largest-divisible-subset](https://github.com/KISHAN1506/DSA_leetcode/tree/master/0368-largest-divisible-subset) |
@@ -591,4 +593,8 @@
 |  |
 | ------- |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/KISHAN1506/DSA_leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/KISHAN1506/DSA_leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
