@@ -6,10 +6,6 @@ public:
             mpp[it]++;
         }
 
-        for(auto& it : mpp){
-            cout<<it.first<<" "<<it.second<<endl;
-        }
-
         string ans = "";
         int cnt = 1;
         for(auto& it : arr){
